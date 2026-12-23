@@ -1,0 +1,19 @@
+name = "smartnews-cf-workers"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+DB_ID = ""
+SITE_URL = "https://smartnews.de5.net"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "SmartNewsDB"
+database_id = ""
+
+[assets]
+public_dir = "public"
+
+[observability]
+enabled = true
