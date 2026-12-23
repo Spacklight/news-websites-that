@@ -1,0 +1,13 @@
+/* Admin dashboard custom styles */
+#seoPreview {
+  border: 1px dashed #cbd5e1;
+  background: #f8fafc;
+}
+.placeholder {
+  background: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  font-size: 0.875rem;
+}
