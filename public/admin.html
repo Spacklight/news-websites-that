@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>SmartNews Admin</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+  <style>body{font-family:'Inter',sans-serif;background:#f8fafc;color:#0f172a}</style>
+
+  <meta name="generator" content="Nemotron Studio">
+</head>
+<body class="h-screen flex overflow-hidden">
+  <aside class="w-64 bg-slate-900 text-white hidden md:flex flex-col">
+    <div class="p-6 font-bold text-xl tracking-tight">SmartNews Admin</div>
+    <nav class="flex-1 p-4 space-y-2">
+      <a href="#" class="block px-4 py-2 rounded bg-blue-600 text-white">Posts</a>
+      <a href="#" class="block px-4 py-2 rounded hover:bg-slate-800 text-slate-300">AI Drafts</a>
+      <a href="#" class="block px-4 py-2 rounded hover:bg-slate-800 text-slate-300">Settings</a>
+    </nav>
+    <div class="p-4">
+      <button id="logoutBtn" class="w-full px-4 py-2 rounded bg-red-600 text-white">Logout</button>
+    </div>
+  </aside>
+  <div class="flex-1 flex flex-col overflow-hidden">
+    <header class="h-16 border-b flex items-center justify-between px-6 bg-white">
+      <div class="font-bold text-lg">Dashboard</div>
+      <div class="text-sm text-slate-500" id="siteUrl"></div>
+    </header>
+    <main class="flex-1 overflow-y-auto p-8" id="app"></main>
+  </div>
+  <script src="/assets/js/admin.js"></script>
+
+<!-- Built with Nemotron Studio -->
+<div data-nemotron-studio-signature="true" style="display:flex;justify-content:center;align-items:center;padding:18px 16px 26px;font-family:-apple-system,BlinkMacSystemFont,'Inter','Segoe UI',sans-serif;">
+  <span style="display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font-size:11.5px;font-weight:500;letter-spacing:0.01em;color:rgba(120,126,138,0.92);background:rgba(128,128,128,0.08);border:1px solid rgba(128,128,128,0.2);backdrop-filter:blur(6px);">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+      <circle cx="12" cy="12" r="2.5"></circle>
+    </svg>
+    <span>Crafted in <strong style="font-weight:600;color:inherit;">Nemotron Studio</strong></span>
+  </span>
+</div>
+</body>
+</html>
